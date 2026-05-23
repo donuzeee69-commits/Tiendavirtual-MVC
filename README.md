@@ -1,0 +1,2 @@
+# Tiendavirtual-MVC
+MVC PROJECT ON VS 2022
